@@ -1,0 +1,829 @@
+total 50
+Redes sociales, completa: 25
+Redes sociales, descalificada: 2
+Foros y comunidades de vino, completa: 17
+Foros y comunidades de vino, descalificada: 3
+Redes sociales, parcial: 3
+fechas: 2026-10-20 09:24 .. 2026-10-30 17:20
+antes de 2026-10-27 13:18: 25
+columnas: S2,Q3,canal,Q11,Q14,Q1,Q4,respondent_id,Q8,Q6,duracion_segundos,Q5,fecha_hora,Q9,Q7,S1,D1,Q10,Q13,estado,S3,Q2,Q12
+validas 45 completas 42
+
+S1  (respondieron 45/45)
+   20  21–50
+   14  10–20
+    7  51–100
+    4  Más de 100
+
+S3  (respondieron 45/45)
+   34  Las compré yo
+    6  Me las regalaron
+    2  Más o menos mitad y mitad
+    1  Otro: Es herencia de mi suegro, y algunas compro
+    1  Otro: Las compra mi marido, yo solo las tomo
+    1  Otro: Me las regalan los proveedores de la pega y otras compro
+
+Q1  (respondieron 45/45)
+   19  1
+   16  2–3
+    6  4–6
+    2  0
+    2  7 o más
+
+Q2  (respondieron 45/45)
+   16  Revisé las botellas una por una
+   15  Ya tenía pensada una botella para esa ocasión
+   13  Abrí la que estaba más a mano
+    6  Le pregunté a alguien
+    5  Busqué maridaje en Google o ChatGPT
+    3  La eligió otra persona
+    1  Otro: Consulte mis notas de cata del año pasado
+    1  Otro: La que me dijeron que no guardara mucho
+    1  Otro: Mire cual estaba ya en su punto segun la guia
+    1  Usé una app de vino (Vivino u otra)
+
+Q3  (respondieron 45/45)
+   14  1 vez
+   14  2–3 veces
+   12  Ninguna
+    3  No recuerdo
+    2  4 o más
+
+Q4  (respondieron 45/45)
+   16  Una botella pasó su mejor momento sin que la abriera
+   14  Abrí una botella y después me di cuenta de que otra combinaba mejor
+   12  Ninguna de estas
+   11  Compré una botella que ya tenía
+    9  Creí tener una botella que ya no estaba
+    2  Abrí una botella que quería guardar para otra ocasión
+
+Q5  (respondieron 41/45)
+   11  Algo molesto
+   11  Algo placentero
+   10  Ni molesto ni placentero
+    6  Muy placentero
+    3  Muy molesto
+
+Q6  (respondieron 43/45)
+   23  No
+   10  Sí, una vez
+   10  Sí, varias veces
+
+Q7  (respondieron 20/45)
+   11  ChatGPT u otra IA
+    8  Google
+    3  App de vino (Vivino u otra)
+    3  Vendedor o vinoteca
+    2  Amigo o familiar
+    1  Etiqueta o contraetiqueta
+    1  Otro: Un programa de cocina en la tele
+
+Q8  (respondieron 20/45)
+   11  Me sugirió un vino que tenía en casa, y lo abrí
+    4  Me sugirió un tipo de vino general ("un tinto con cuerpo") y tuve que adivinar cuál de los míos calzaba
+    2  Me sugirió algo que no tenía, y abrí otra cosa
+    1  Otro: La app me dio tres opciones y elegi por la añada
+    1  Me sugirió algo que no tenía, y salí a comprar
+    1  No me sirvió
+
+Q9  (respondieron 43/45)
+   28  No llevo registro: lo veo en el mueble o de memoria
+    7  App de vino (Vivino, CellarTracker, InVintory u otra)
+    5  Planilla o notas (Excel, Google Sheets, notas del celular)
+    1  Otro: Cuaderno con fichas por cajon
+    1  Otro: Foto del mueble en el celular
+    1  Otro: Lista pegada en la puerta de la bodega
+
+Q10  (respondieron 42/45)
+   20  Nunca llevé uno
+   11  No, lo sigo llevando
+   11  Sí, lo dejé
+
+Q11  (respondieron 11/45)
+    9  Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+    2  Cargar cada botella nueva tomaba mucho tiempo
+    2  Otras personas de la casa sacaban botellas sin anotarlas
+    1  No me servía para nada concreto
+    1  Otro: Empezo a ser un trabajo mas que un hobby
+
+Q12  (respondieron 42/45)
+   21  Ninguno
+   10  Cursos o catas
+    9  Club de vinos o suscripción de cajas
+    7  Versión premium de una app de vino (Vivino Premium u otra)
+    1  Otro: Un curso de cocina que incluia vinos
+    1  Otro: Bodega climatizada
+
+Q13  (respondieron 7/45)
+    3  $2.000–4.000
+    2  $4.001–8.000
+    1  Menos de $2.000
+    1  No sé
+
+D1  (respondieron 42/45)
+   14  35–44
+   10  45–54
+   10  25–34
+    6  55–64
+    2  65 o más
+
+=== CORTE CANAL ===
+
+##### canal=Redes sociales n=28
+
+S1  (respondieron 28/28)
+   15  21–50
+   13  10–20
+
+S3  (respondieron 28/28)
+   17  Las compré yo
+    6  Me las regalaron
+    2  Más o menos mitad y mitad
+    1  Otro: Es herencia de mi suegro, y algunas compro
+    1  Otro: Las compra mi marido, yo solo las tomo
+    1  Otro: Me las regalan los proveedores de la pega y otras compro
+
+Q1  (respondieron 28/28)
+   18  1
+    8  2–3
+    2  0
+
+Q3  (respondieron 28/28)
+   10  2–3 veces
+    8  Ninguna
+    7  1 vez
+    3  No recuerdo
+
+Q4  (respondieron 28/28)
+   11  Abrí una botella y después me di cuenta de que otra combinaba mejor
+   11  Ninguna de estas
+    7  Una botella pasó su mejor momento sin que la abriera
+    4  Creí tener una botella que ya no estaba
+    1  Abrí una botella que quería guardar para otra ocasión
+
+Q5  (respondieron 24/28)
+    9  Ni molesto ni placentero
+    8  Algo molesto
+    5  Algo placentero
+    2  Muy molesto
+
+Q6  (respondieron 26/28)
+   15  No
+    8  Sí, una vez
+    3  Sí, varias veces
+
+Q8  (respondieron 11/28)
+    5  Me sugirió un vino que tenía en casa, y lo abrí
+    2  Me sugirió un tipo de vino general ("un tinto con cuerpo") y tuve que adivinar cuál de los míos calzaba
+    2  Me sugirió algo que no tenía, y abrí otra cosa
+    1  Me sugirió algo que no tenía, y salí a comprar
+    1  No me sirvió
+
+Q9  (respondieron 26/28)
+   25  No llevo registro: lo veo en el mueble o de memoria
+    1  Otro: Lista pegada en la puerta de la bodega
+
+Q10  (respondieron 25/28)
+   20  Nunca llevé uno
+    3  Sí, lo dejé
+    2  No, lo sigo llevando
+
+Q11  (respondieron 3/28)
+    3  Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+    1  Otras personas de la casa sacaban botellas sin anotarlas
+
+Q12  (respondieron 25/28)
+   21  Ninguno
+    3  Cursos o catas
+    1  Otro: Un curso de cocina que incluia vinos
+
+Q13  (respondieron 0/28)
+
+##### canal=Foros y comunidades de vino n=17
+
+S1  (respondieron 17/17)
+    7  51–100
+    5  21–50
+    4  Más de 100
+    1  10–20
+
+S3  (respondieron 17/17)
+   17  Las compré yo
+
+Q1  (respondieron 17/17)
+    8  2–3
+    6  4–6
+    2  7 o más
+    1  1
+
+Q3  (respondieron 17/17)
+    7  1 vez
+    4  2–3 veces
+    4  Ninguna
+    2  4 o más
+
+Q4  (respondieron 17/17)
+   11  Compré una botella que ya tenía
+    9  Una botella pasó su mejor momento sin que la abriera
+    5  Creí tener una botella que ya no estaba
+    3  Abrí una botella y después me di cuenta de que otra combinaba mejor
+    1  Ninguna de estas
+    1  Abrí una botella que quería guardar para otra ocasión
+
+Q5  (respondieron 17/17)
+    6  Muy placentero
+    6  Algo placentero
+    3  Algo molesto
+    1  Ni molesto ni placentero
+    1  Muy molesto
+
+Q6  (respondieron 17/17)
+    8  No
+    7  Sí, varias veces
+    2  Sí, una vez
+
+Q8  (respondieron 9/17)
+    6  Me sugirió un vino que tenía en casa, y lo abrí
+    2  Me sugirió un tipo de vino general ("un tinto con cuerpo") y tuve que adivinar cuál de los míos calzaba
+    1  Otro: La app me dio tres opciones y elegi por la añada
+
+Q9  (respondieron 17/17)
+    7  App de vino (Vivino, CellarTracker, InVintory u otra)
+    5  Planilla o notas (Excel, Google Sheets, notas del celular)
+    3  No llevo registro: lo veo en el mueble o de memoria
+    1  Otro: Cuaderno con fichas por cajon
+    1  Otro: Foto del mueble en el celular
+
+Q10  (respondieron 17/17)
+    9  No, lo sigo llevando
+    8  Sí, lo dejé
+
+Q11  (respondieron 8/17)
+    6  Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+    2  Cargar cada botella nueva tomaba mucho tiempo
+    1  No me servía para nada concreto
+    1  Otras personas de la casa sacaban botellas sin anotarlas
+    1  Otro: Empezo a ser un trabajo mas que un hobby
+
+Q12  (respondieron 17/17)
+    9  Club de vinos o suscripción de cajas
+    7  Versión premium de una app de vino (Vivino Premium u otra)
+    7  Cursos o catas
+    1  Otro: Bodega climatizada
+
+Q13  (respondieron 7/17)
+    3  $2.000–4.000
+    2  $4.001–8.000
+    1  Menos de $2.000
+    1  No sé
+
+=== CORTE SUBGRUPO ===
+
+##### sub=compra n=34
+
+S1  (respondieron 34/34)
+   16  21–50
+    7  51–100
+    7  10–20
+    4  Más de 100
+
+Q1  (respondieron 34/34)
+   16  2–3
+   10  1
+    6  4–6
+    2  7 o más
+
+Q2  (respondieron 34/34)
+   15  Revisé las botellas una por una
+   14  Ya tenía pensada una botella para esa ocasión
+    8  Abrí la que estaba más a mano
+    5  Busqué maridaje en Google o ChatGPT
+    2  Le pregunté a alguien
+    1  Otro: La que me dijeron que no guardara mucho
+    1  Usé una app de vino (Vivino u otra)
+    1  Otro: Mire cual estaba ya en su punto segun la guia
+    1  Otro: Consulte mis notas de cata del año pasado
+
+Q3  (respondieron 34/34)
+   14  2–3 veces
+   11  1 vez
+    7  Ninguna
+    2  4 o más
+
+Q4  (respondieron 34/34)
+   12  Abrí una botella y después me di cuenta de que otra combinaba mejor
+   12  Una botella pasó su mejor momento sin que la abriera
+   11  Compré una botella que ya tenía
+    9  Creí tener una botella que ya no estaba
+    7  Ninguna de estas
+    2  Abrí una botella que quería guardar para otra ocasión
+
+Q5  (respondieron 31/34)
+   11  Algo molesto
+    9  Algo placentero
+    6  Muy placentero
+    3  Muy molesto
+    2  Ni molesto ni placentero
+
+Q6  (respondieron 33/34)
+   17  No
+   10  Sí, varias veces
+    6  Sí, una vez
+
+Q8  (respondieron 16/34)
+    9  Me sugirió un vino que tenía en casa, y lo abrí
+    3  Me sugirió un tipo de vino general ("un tinto con cuerpo") y tuve que adivinar cuál de los míos calzaba
+    1  Me sugirió algo que no tenía, y salí a comprar
+    1  Otro: La app me dio tres opciones y elegi por la añada
+    1  Me sugirió algo que no tenía, y abrí otra cosa
+    1  No me sirvió
+
+Q9  (respondieron 33/34)
+   19  No llevo registro: lo veo en el mueble o de memoria
+    7  App de vino (Vivino, CellarTracker, InVintory u otra)
+    5  Planilla o notas (Excel, Google Sheets, notas del celular)
+    1  Otro: Cuaderno con fichas por cajon
+    1  Otro: Foto del mueble en el celular
+
+Q10  (respondieron 32/34)
+   11  Sí, lo dejé
+   11  Nunca llevé uno
+   10  No, lo sigo llevando
+
+Q11  (respondieron 11/34)
+    9  Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+    2  Cargar cada botella nueva tomaba mucho tiempo
+    2  Otras personas de la casa sacaban botellas sin anotarlas
+    1  No me servía para nada concreto
+    1  Otro: Empezo a ser un trabajo mas que un hobby
+
+Q12  (respondieron 32/34)
+   12  Ninguno
+    9  Club de vinos o suscripción de cajas
+    9  Cursos o catas
+    7  Versión premium de una app de vino (Vivino Premium u otra)
+    1  Otro: Un curso de cocina que incluia vinos
+    1  Otro: Bodega climatizada
+
+Q13  (respondieron 7/34)
+    3  $2.000–4.000
+    2  $4.001–8.000
+    1  Menos de $2.000
+    1  No sé
+
+##### sub=regalo n=6
+
+S1  (respondieron 6/6)
+    4  10–20
+    2  21–50
+
+Q1  (respondieron 6/6)
+    5  1
+    1  0
+
+Q2  (respondieron 6/6)
+    3  Abrí la que estaba más a mano
+    2  La eligió otra persona
+    1  Revisé las botellas una por una
+    1  Le pregunté a alguien
+
+Q3  (respondieron 6/6)
+    4  Ninguna
+    2  1 vez
+
+Q4  (respondieron 6/6)
+    3  Ninguna de estas
+    2  Una botella pasó su mejor momento sin que la abriera
+    1  Abrí una botella y después me di cuenta de que otra combinaba mejor
+
+Q5  (respondieron 6/6)
+    5  Ni molesto ni placentero
+    1  Algo placentero
+
+Q6  (respondieron 6/6)
+    4  No
+    2  Sí, una vez
+
+Q8  (respondieron 2/6)
+    1  Me sugirió un vino que tenía en casa, y lo abrí
+    1  Me sugirió algo que no tenía, y abrí otra cosa
+
+Q9  (respondieron 6/6)
+    6  No llevo registro: lo veo en el mueble o de memoria
+
+Q10  (respondieron 6/6)
+    6  Nunca llevé uno
+
+Q11  (respondieron 0/6)
+
+Q12  (respondieron 6/6)
+    6  Ninguno
+
+Q13  (respondieron 0/6)
+
+##### sub=mitad n=2
+
+S1  (respondieron 2/2)
+    1  21–50
+    1  10–20
+
+Q1  (respondieron 2/2)
+    2  1
+
+Q2  (respondieron 2/2)
+    1  Abrí la que estaba más a mano
+    1  Le pregunté a alguien
+    1  Ya tenía pensada una botella para esa ocasión
+
+Q3  (respondieron 2/2)
+    1  No recuerdo
+    1  1 vez
+
+Q4  (respondieron 2/2)
+    1  Ninguna de estas
+    1  Abrí una botella y después me di cuenta de que otra combinaba mejor
+
+Q5  (respondieron 1/2)
+    1  Algo placentero
+
+Q6  (respondieron 1/2)
+    1  Sí, una vez
+
+Q8  (respondieron 1/2)
+    1  Me sugirió un vino que tenía en casa, y lo abrí
+
+Q9  (respondieron 1/2)
+    1  No llevo registro: lo veo en el mueble o de memoria
+
+Q10  (respondieron 1/2)
+    1  Nunca llevé uno
+
+Q11  (respondieron 0/2)
+
+Q12  (respondieron 1/2)
+    1  Cursos o catas
+
+Q13  (respondieron 0/2)
+
+##### sub=otro n=3
+
+S1  (respondieron 3/3)
+    2  10–20
+    1  21–50
+
+Q1  (respondieron 3/3)
+    2  1
+    1  0
+
+Q2  (respondieron 3/3)
+    2  Le pregunté a alguien
+    1  La eligió otra persona
+    1  Abrí la que estaba más a mano
+
+Q3  (respondieron 3/3)
+    2  No recuerdo
+    1  Ninguna
+
+Q4  (respondieron 3/3)
+    2  Una botella pasó su mejor momento sin que la abriera
+    1  Ninguna de estas
+
+Q5  (respondieron 3/3)
+    3  Ni molesto ni placentero
+
+Q6  (respondieron 3/3)
+    2  No
+    1  Sí, una vez
+
+Q8  (respondieron 1/3)
+    1  Me sugirió un tipo de vino general ("un tinto con cuerpo") y tuve que adivinar cuál de los míos calzaba
+
+Q9  (respondieron 3/3)
+    2  No llevo registro: lo veo en el mueble o de memoria
+    1  Otro: Lista pegada en la puerta de la bodega
+
+Q10  (respondieron 3/3)
+    2  Nunca llevé uno
+    1  No, lo sigo llevando
+
+Q11  (respondieron 0/3)
+
+Q12  (respondieron 3/3)
+    3  Ninguno
+
+Q13  (respondieron 0/3)
+
+canal x sub
+Redes sociales, compra: 17
+Foros y comunidades de vino, compra: 17
+Redes sociales, regalo: 6
+Redes sociales, mitad: 2
+Redes sociales, otro: 3
+
+=== TABLA ===
+R01 Redes comp 412s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, varias veces | Q9 No llevo r | Q10 Sí, lo dejé
+R03 Foros comp 488s | 51–100 | compra | Q1 4–6 | Q3 2–3 veces | Q5 Algo placentero | Q6 No | Q9 Planilla o | Q10 Sí, lo dejé
+R04 Redes comp 176s | 10–20 | regalo | Q1 1 | Q3 Ninguna | Q5 Ni molesto ni placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R05 Redes comp 265s | 10–20 | compra | Q1 1 | Q3 1 vez | Q5 Algo placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R06 Foros comp 530s | Más de 100 | compra | Q1 7 o más | Q3 Ninguna | Q5 Muy placentero | Q6 Sí, varias veces | Q9 App de vin | Q10 No, lo sigo llevando
+R07 Redes comp 302s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R08 Redes comp 245s | 10–20 | regalo | Q1 0 | Q3 Ninguna | Q5 Ni molesto ni placentero | Q6 Sí, una vez | Q9 No llevo r | Q10 Nunca llevé uno
+R09 Redes comp 380s | 21–50 | mitad | Q1 1 | Q3 1 vez | Q5 Algo placentero | Q6 Sí, una vez | Q9 No llevo r | Q10 Nunca llevé uno
+R11 Redes comp 340s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Muy molesto | Q6 No | Q9 No llevo r | Q10 Sí, lo dejé
+R12 Foros comp 455s | 51–100 | compra | Q1 2–3 | Q3 4 o más | Q5 Algo molesto | Q6 Sí, varias veces | Q9 No llevo r | Q10 Sí, lo dejé
+R13 Redes comp 112s | 10–20 | compra | Q1 1 | Q3 Ninguna | Q5  | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R14 Redes comp 295s | 10–20 | otro | Q1 1 | Q3 No recuerdo | Q5 Ni molesto ni placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R15 Redes comp 360s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, varias veces | Q9 No llevo r | Q10 Nunca llevé uno
+R17 Foros comp 510s | 21–50 | compra | Q1 4–6 | Q3 1 vez | Q5 Algo placentero | Q6 Sí, varias veces | Q9 App de vin | Q10 No, lo sigo llevando
+R18 Redes comp 420s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, una vez | Q9 No llevo r | Q10 Nunca llevé uno
+R19 Redes comp 275s | 10–20 | compra | Q1 1 | Q3 1 vez | Q5 Algo placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R20 Foros comp 400s | 51–100 | compra | Q1 4–6 | Q3 2–3 veces | Q5 Ni molesto ni placentero | Q6 No | Q9 App de vin | Q10 Sí, lo dejé
+R21 Redes parc 98s | 21–50 | compra | Q1 1 | Q3 2–3 veces | Q5  | Q6  | Q9  | Q10 
+R22 Redes comp 370s | 21–50 | regalo | Q1 1 | Q3 Ninguna | Q5 Ni molesto ni placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R23 Foros comp 440s | Más de 100 | compra | Q1 4–6 | Q3 1 vez | Q5 Muy placentero | Q6 No | Q9 App de vin | Q10 No, lo sigo llevando
+R24 Redes comp 330s | 10–20 | regalo | Q1 1 | Q3 Ninguna | Q5 Algo placentero | Q6 Sí, una vez | Q9 No llevo r | Q10 Nunca llevé uno
+R25 Redes comp 285s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, una vez | Q9 No llevo r | Q10 Sí, lo dejé
+R26 Foros comp 345s | 21–50 | compra | Q1 2–3 | Q3 1 vez | Q5 Algo placentero | Q6 Sí, una vez | Q9 App de vin | Q10 No, lo sigo llevando
+R28 Foros comp 465s | 51–100 | compra | Q1 2–3 | Q3 4 o más | Q5 Muy molesto | Q6 Sí, varias veces | Q9 No llevo r | Q10 Sí, lo dejé
+R29 Redes comp 205s | 10–20 | compra | Q1 1 | Q3 Ninguna | Q5 Muy molesto | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R30 Redes comp 315s | 21–50 | otro | Q1 1 | Q3 No recuerdo | Q5 Ni molesto ni placentero | Q6 Sí, una vez | Q9 Otro: List | Q10 No, lo sigo llevando
+R31 Foros comp 390s | 21–50 | compra | Q1 2–3 | Q3 Ninguna | Q5 Muy placentero | Q6 No | Q9 Planilla o | Q10 Sí, lo dejé
+R32 Redes comp 260s | 21–50 | compra | Q1 1 | Q3 2–3 veces | Q5 Algo molesto | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R33 Redes parc 88s | 10–20 | mitad | Q1 1 | Q3 No recuerdo | Q5  | Q6  | Q9  | Q10 
+R34 Foros comp 505s | Más de 100 | compra | Q1 7 o más | Q3 1 vez | Q5 Algo placentero | Q6 Sí, varias veces | Q9 App de vin | Q10 No, lo sigo llevando
+R35 Redes comp 124s | 10–20 | compra | Q1 1 | Q3 Ninguna | Q5  | Q6 No | Q9 No llevo r | Q10 No, lo sigo llevando
+R37 Redes comp 350s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, varias veces | Q9 No llevo r | Q10 Nunca llevé uno
+R38 Redes comp 225s | 10–20 | regalo | Q1 1 | Q3 1 vez | Q5 Ni molesto ni placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R39 Foros comp 430s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, varias veces | Q9 No llevo r | Q10 Sí, lo dejé
+R40 Redes comp 320s | 10–20 | otro | Q1 0 | Q3 Ninguna | Q5 Ni molesto ni placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R41 Redes parc 180s | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, una vez | Q9 No llevo r | Q10 
+R42 Foros comp 470s | 51–100 | compra | Q1 2–3 | Q3 1 vez | Q5 Algo placentero | Q6 No | Q9 Planilla o | Q10 No, lo sigo llevando
+R43 Redes comp 300s | 21–50 | compra | Q1 1 | Q3 1 vez | Q5 Ni molesto ni placentero | Q6 Sí, una vez | Q9 No llevo r | Q10 Nunca llevé uno
+R44 Foros comp 415s | 10–20 | compra | Q1 1 | Q3 1 vez | Q5 Muy placentero | Q6 No | Q9 Planilla o | Q10 No, lo sigo llevando
+R45 Foros comp 295s | 51–100 | compra | Q1 4–6 | Q3 Ninguna | Q5 Muy placentero | Q6 No | Q9 App de vin | Q10 No, lo sigo llevando
+R46 Redes comp 250s | 10–20 | compra | Q1 1 | Q3 1 vez | Q5 Algo placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R47 Foros comp 385s | 21–50 | compra | Q1 2–3 | Q3 1 vez | Q5 Algo placentero | Q6 Sí, una vez | Q9 Otro: Foto | Q10 Sí, lo dejé
+R48 Redes comp 345s | 21–50 | regalo | Q1 1 | Q3 1 vez | Q5 Ni molesto ni placentero | Q6 No | Q9 No llevo r | Q10 Nunca llevé uno
+R49 Foros comp 360s | 51–100 | compra | Q1 2–3 | Q3 2–3 veces | Q5 Algo molesto | Q6 Sí, varias veces | Q9 Planilla o | Q10 Sí, lo dejé
+R50 Foros comp 275s | Más de 100 | compra | Q1 4–6 | Q3 Ninguna | Q5 Muy placentero | Q6 No | Q9 Otro: Cuad | Q10 No, lo sigo llevando
+
+speeders completas <180s: R04=176, R13=112, R35=124
+Q6 si vs Q8 presente, discrepancias: 
+Q10 dejo vs Q11 presente, discrepancias: 
+Q12 premium vs Q13 presente, discrepancias: 
+Q9 con registro y Q10 nunca: 
+Q9 con registro y Q10 dejo: R03, R20, R31, R49
+Q9 sin registro y Q10 sigo: R35
+Q14 respondieron: 28
+
+=== CRUCES ===
+Q3>=2 (16): R01, R03, R07, R11, R12, R15, R18, R20, R21, R25, R28, R32, R37, R39, R41, R49
+Q1>=2 (24): R01, R03, R06, R07, R11, R12, R15, R17, R18, R20, R23, R25, R26, R28, R31, R34, R37, R39, R41, R42, R45, R47, R49, R50
+Q1>=1 (43)
+Q3>=2 y Q1>=2 (14): R01, R03, R07, R11, R12, R15, R18, R20, R25, R28, R37, R39, R41, R49
+molesto (14): R01, R07, R11, R12, R15, R18, R25, R28, R29, R32, R37, R39, R41, R49
+placentero (17): R03, R05, R06, R09, R17, R19, R23, R24, R26, R31, R34, R42, R44, R45, R46, R47, R50
+--- molestos detalle
+R01 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Ninguno
+R07 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Ninguno
+R11 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Ninguno
+R12 | Foros | 51–100 | compra | Q1 2–3 | Q3 4 o más | Q12 Club de vinos o suscripción de cajas
+R15 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Ninguno
+R18 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Cursos o catas
+R25 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Ninguno
+R28 | Foros | 51–100 | compra | Q1 2–3 | Q3 4 o más | Q12 Club de vinos o suscripción de cajas
+R29 | Redes | 10–20 | compra | Q1 1 | Q3 Ninguna | Q12 Ninguno
+R32 | Redes | 21–50 | compra | Q1 1 | Q3 2–3 veces | Q12 Ninguno
+R37 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Ninguno
+R39 | Foros | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Club de vinos o suscripción de cajas; Cursos o catas
+R41 | Redes | 21–50 | compra | Q1 2–3 | Q3 2–3 veces | Q12 
+R49 | Foros | 51–100 | compra | Q1 2–3 | Q3 2–3 veces | Q12 Club de vinos o suscripción de cajas
+--- Q3>=2 detalle
+R01 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Ninguno | Q10 Sí, lo dejé
+R03 | Foros | 51–100 | compra | Q1 4–6 | Q5 Algo placentero | Q12 Club de vinos o suscripción de cajas; Cursos o catas | Q10 Sí, lo dejé
+R07 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Ninguno | Q10 Nunca llevé uno
+R11 | Redes | 21–50 | compra | Q1 2–3 | Q5 Muy molesto | Q12 Ninguno | Q10 Sí, lo dejé
+R12 | Foros | 51–100 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Club de vinos o suscripción de cajas | Q10 Sí, lo dejé
+R15 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Ninguno | Q10 Nunca llevé uno
+R18 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Cursos o catas | Q10 Nunca llevé uno
+R20 | Foros | 51–100 | compra | Q1 4–6 | Q5 Ni molesto ni placentero | Q12 Versión premium de una app de vino (Vivino Premium u otra) | Q10 Sí, lo dejé
+R21 | Redes | 21–50 | compra | Q1 1 | Q5  | Q12  | Q10 
+R25 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Ninguno | Q10 Sí, lo dejé
+R28 | Foros | 51–100 | compra | Q1 2–3 | Q5 Muy molesto | Q12 Club de vinos o suscripción de cajas | Q10 Sí, lo dejé
+R32 | Redes | 21–50 | compra | Q1 1 | Q5 Algo molesto | Q12 Ninguno | Q10 Nunca llevé uno
+R37 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Ninguno | Q10 Nunca llevé uno
+R39 | Foros | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Club de vinos o suscripción de cajas; Cursos o catas | Q10 Sí, lo dejé
+R41 | Redes | 21–50 | compra | Q1 2–3 | Q5 Algo molesto | Q12  | Q10 
+R49 | Foros | 51–100 | compra | Q1 2–3 | Q5 Algo molesto | Q12 Club de vinos o suscripción de cajas | Q10 Sí, lo dejé
+--- premium detalle
+R06 | Más de 100 | Q1 7 o más | Q3 Ninguna | Q5 Muy placentero | Q9 App de vin | Q13 $4.001–8.000
+R17 | 21–50 | Q1 4–6 | Q3 1 vez | Q5 Algo placentero | Q9 App de vin | Q13 $2.000–4.000
+R20 | 51–100 | Q1 4–6 | Q3 2–3 veces | Q5 Ni molesto ni placentero | Q9 App de vin | Q13 No sé
+R23 | Más de 100 | Q1 4–6 | Q3 1 vez | Q5 Muy placentero | Q9 App de vin | Q13 $2.000–4.000
+R26 | 21–50 | Q1 2–3 | Q3 1 vez | Q5 Algo placentero | Q9 App de vin | Q13 Menos de $2.000
+R34 | Más de 100 | Q1 7 o más | Q3 1 vez | Q5 Algo placentero | Q9 App de vin | Q13 $4.001–8.000
+R45 | 51–100 | Q1 4–6 | Q3 Ninguna | Q5 Muy placentero | Q9 App de vin | Q13 $2.000–4.000
+--- Q8 detalle
+R01 | Redes | compra | S1 21–50 | Q6 Sí, varias veces | Q7 ChatGPT u otra IA; Google | Q9 No llevo r | Q3 2–3 veces | Q8 Me sugirió un vino que tenía en 
+R06 | Foros | compra | S1 Más de 100 | Q6 Sí, varias veces | Q7 App de vino (Vivino u otra); Vendedor o vinoteca | Q9 App de vin | Q3 Ninguna | Q8 Otro: La app me dio tres opcione
+R08 | Redes | regalo | S1 10–20 | Q6 Sí, una vez | Q7 Amigo o familiar | Q9 No llevo r | Q3 Ninguna | Q8 Me sugirió algo que no tenía, y 
+R09 | Redes | mitad | S1 21–50 | Q6 Sí, una vez | Q7 ChatGPT u otra IA | Q9 No llevo r | Q3 1 vez | Q8 Me sugirió un vino que tenía en 
+R12 | Foros | compra | S1 51–100 | Q6 Sí, varias veces | Q7 Google; Vendedor o vinoteca | Q9 No llevo r | Q3 4 o más | Q8 Me sugirió un tipo de vino gener
+R15 | Redes | compra | S1 21–50 | Q6 Sí, varias veces | Q7 ChatGPT u otra IA | Q9 No llevo r | Q3 2–3 veces | Q8 Me sugirió un vino que tenía en 
+R17 | Foros | compra | S1 21–50 | Q6 Sí, varias veces | Q7 App de vino (Vivino u otra); ChatGPT u otra IA | Q9 App de vin | Q3 1 vez | Q8 Me sugirió un vino que tenía en 
+R18 | Redes | compra | S1 21–50 | Q6 Sí, una vez | Q7 Google | Q9 No llevo r | Q3 2–3 veces | Q8 Me sugirió un tipo de vino gener
+R24 | Redes | regalo | S1 10–20 | Q6 Sí, una vez | Q7 ChatGPT u otra IA | Q9 No llevo r | Q3 Ninguna | Q8 Me sugirió un vino que tenía en 
+R25 | Redes | compra | S1 21–50 | Q6 Sí, una vez | Q7 Google | Q9 No llevo r | Q3 2–3 veces | Q8 Me sugirió algo que no tenía, y 
+R26 | Foros | compra | S1 21–50 | Q6 Sí, una vez | Q7 App de vino (Vivino u otra) | Q9 App de vin | Q3 1 vez | Q8 Me sugirió un vino que tenía en 
+R28 | Foros | compra | S1 51–100 | Q6 Sí, varias veces | Q7 ChatGPT u otra IA; Google | Q9 No llevo r | Q3 4 o más | Q8 Me sugirió un vino que tenía en 
+R30 | Redes | otro | S1 21–50 | Q6 Sí, una vez | Q7 Google; Amigo o familiar | Q9 Otro: List | Q3 No recuerdo | Q8 Me sugirió un tipo de vino gener
+R34 | Foros | compra | S1 Más de 100 | Q6 Sí, varias veces | Q7 ChatGPT u otra IA; Vendedor o vinoteca | Q9 App de vin | Q3 1 vez | Q8 Me sugirió un vino que tenía en 
+R37 | Redes | compra | S1 21–50 | Q6 Sí, varias veces | Q7 Google; Etiqueta o contraetiqueta | Q9 No llevo r | Q3 2–3 veces | Q8 No me sirvió
+R39 | Foros | compra | S1 21–50 | Q6 Sí, varias veces | Q7 ChatGPT u otra IA | Q9 No llevo r | Q3 2–3 veces | Q8 Me sugirió un vino que tenía en 
+R41 | Redes | compra | S1 21–50 | Q6 Sí, una vez | Q7 ChatGPT u otra IA | Q9 No llevo r | Q3 2–3 veces | Q8 Me sugirió un vino que tenía en 
+R43 | Redes | compra | S1 21–50 | Q6 Sí, una vez | Q7 Otro: Un programa de cocina en la tele | Q9 No llevo r | Q3 1 vez | Q8 Me sugirió algo que no tenía, y 
+R47 | Foros | compra | S1 21–50 | Q6 Sí, una vez | Q7 ChatGPT u otra IA | Q9 Otro: Foto | Q3 1 vez | Q8 Me sugirió un vino que tenía en 
+R49 | Foros | compra | S1 51–100 | Q6 Sí, varias veces | Q7 Google; ChatGPT u otra IA | Q9 Planilla o | Q3 2–3 veces | Q8 Me sugirió un tipo de vino gener
+--- por S1
+
+##### S1=21–50 n=20
+
+Q1  (respondieron 20/20)
+   12  2–3
+    7  1
+    1  4–6
+
+Q3  (respondieron 20/20)
+   11  2–3 veces
+    6  1 vez
+    2  Ninguna
+    1  No recuerdo
+
+Q5  (respondieron 19/20)
+    9  Algo molesto
+    4  Algo placentero
+    4  Ni molesto ni placentero
+    1  Muy placentero
+    1  Muy molesto
+
+Q9  (respondieron 19/20)
+   14  No llevo registro: lo veo en el mueble o de memoria
+    2  App de vino (Vivino, CellarTracker, InVintory u otra)
+    1  Otro: Foto del mueble en el celular
+    1  Otro: Lista pegada en la puerta de la bodega
+    1  Planilla o notas (Excel, Google Sheets, notas del celular)
+
+Q10  (respondieron 18/20)
+    9  Nunca llevé uno
+    6  Sí, lo dejé
+    3  No, lo sigo llevando
+
+Q12  (respondieron 18/20)
+   11  Ninguno
+    4  Cursos o catas
+    2  Club de vinos o suscripción de cajas
+    2  Versión premium de una app de vino (Vivino Premium u otra)
+
+##### S1=51–100 n=7
+
+Q1  (respondieron 7/7)
+    4  2–3
+    3  4–6
+
+Q3  (respondieron 7/7)
+    3  2–3 veces
+    2  4 o más
+    1  Ninguna
+    1  1 vez
+
+Q5  (respondieron 7/7)
+    2  Algo molesto
+    2  Algo placentero
+    1  Muy placentero
+    1  Muy molesto
+    1  Ni molesto ni placentero
+
+Q9  (respondieron 7/7)
+    3  Planilla o notas (Excel, Google Sheets, notas del celular)
+    2  App de vino (Vivino, CellarTracker, InVintory u otra)
+    2  No llevo registro: lo veo en el mueble o de memoria
+
+Q10  (respondieron 7/7)
+    5  Sí, lo dejé
+    2  No, lo sigo llevando
+
+Q12  (respondieron 7/7)
+    5  Club de vinos o suscripción de cajas
+    2  Cursos o catas
+    2  Versión premium de una app de vino (Vivino Premium u otra)
+
+##### S1=10–20 n=14
+
+Q1  (respondieron 14/14)
+   12  1
+    2  0
+
+Q3  (respondieron 14/14)
+    7  Ninguna
+    5  1 vez
+    2  No recuerdo
+
+Q5  (respondieron 11/14)
+    5  Ni molesto ni placentero
+    4  Algo placentero
+    1  Muy molesto
+    1  Muy placentero
+
+Q9  (respondieron 13/14)
+   12  No llevo registro: lo veo en el mueble o de memoria
+    1  Planilla o notas (Excel, Google Sheets, notas del celular)
+
+Q10  (respondieron 13/14)
+   11  Nunca llevé uno
+    2  No, lo sigo llevando
+
+Q12  (respondieron 13/14)
+   10  Ninguno
+    2  Cursos o catas
+    1  Otro: Un curso de cocina que incluia vinos
+
+##### S1=Más de 100 n=4
+
+Q1  (respondieron 4/4)
+    2  4–6
+    2  7 o más
+
+Q3  (respondieron 4/4)
+    2  1 vez
+    2  Ninguna
+
+Q5  (respondieron 4/4)
+    3  Muy placentero
+    1  Algo placentero
+
+Q9  (respondieron 4/4)
+    3  App de vino (Vivino, CellarTracker, InVintory u otra)
+    1  Otro: Cuaderno con fichas por cajon
+
+Q10  (respondieron 4/4)
+    4  No, lo sigo llevando
+
+Q12  (respondieron 4/4)
+    3  Versión premium de una app de vino (Vivino Premium u otra)
+    2  Club de vinos o suscripción de cajas
+    2  Cursos o catas
+    1  Otro: Bodega climatizada
+--- Q4 cualquiera costo: 33
+--- Sin Q10 Nunca dentro de sin registro
+sin registro: 28
+  Sí, lo dejé: 6 -> R01, R11, R12, R25, R28, R39
+  Nunca llevé uno: 20 -> R04, R05, R07, R08, R09, R13, R14, R15, R18, R19, R22, R24, R29, R32, R37, R38, R40, R43, R46, R48
+  No, lo sigo llevando: 1 -> R35
+  : 1 -> R41
+sin registro y Q5 molesto: R01, R07, R11, R12, R15, R18, R25, R28, R29, R32, R37, R39, R41
+--- Q3>=2 sin >100
+--- speeders <=180: R04=176/completa, R13=112/completa, R21=98/parcial, R33=88/parcial, R35=124/completa, R41=180/parcial
+antes de 2026-10-27 13:18 en total: 25
+
+Q14 lista
+R01 | compra | 21–50 :: Tengo varios cabernet parecidos y nunca me acuerdo cual era el bueno. Le pregunto a ChatGPT y le tengo que dictar lo que hay en el mueble, me toma un rato
+R03 | compra | 51–100 :: Lo que cuesta es cruzar lo que quiero tomar con lo que esta listo para tomarse. Reviso la planilla y aun asi voy a la bodega a mirar
+R06 | compra | Más de 100 :: Decidir cuando abrir las de guarda larga. Tengo unas que compre para 2030 y me tienta abrirlas antes
+R07 | compra | 21–50 :: Me cuesta cuando hay visitas, quedo un rato largo frente al mueble y la comida se enfria
+R09 | mitad | 21–50 :: Saber si aguanta otro año o ya hay que tomarla
+R11 | compra | 21–50 :: Creo que tengo un malbec y cuando voy a buscarlo ya no esta, se lo llevaron a un asado sin avisar. Me pasa seguido y termino comprando otro de apuro
+R12 | compra | 51–100 :: Son muchas y las tengo en dos lugares distintos. Cuando busco maridaje me dicen un pinot y tengo que ir a mirar a los dos lados
+R15 | compra | 21–50 :: Que todo me parece bueno para un rato y nada para la cena jaja
+R17 | compra | 21–50 :: Pasa poco, la app me ayuda pero tampoco la abro siempre
+R18 | compra | 21–50 :: Elegir entre los de precio parecido, me da lata equivocarme
+R19 | compra | 10–20 :: A veces me tinca uno y justo no pega con nada de lo que hay en la mesa
+R20 | compra | 51–100 :: Que la app diga que tengo 6 y tengo 4. Ya no le creo
+R22 | regalo | 21–50 :: me da lo mismo, abro cualquiera
+R23 | compra | Más de 100 :: Las que tienen ventana corta, se me pasan
+R24 | regalo | 10–20 :: Mi pareja elige casi siempre, yo solo pongo la mesa
+R28 | compra | 51–100 :: Me paso media hora eligiendo y despues igual me arrepiento. Antes anotaba todo pero en cuanto se me paso una vez ya no confie
+R29 | compra | 10–20 :: Que son casi todas iguales
+R30 | otro | 21–50 :: No se cuales siguen buenas
+R31 | compra | 21–50 :: Nada, me arme un orden por tipo de cepa y listo
+R34 | compra | Más de 100 :: Elegir cuando hay vino viejo que ya esta para tomarlo y gente que no lo va a apreciar
+R37 | compra | 21–50 :: Buscar en internet no sirve si no sabes que tienes. Me demoro y al final tomo lo de siempre
+R39 | compra | 21–50 :: La lista ya no coincide con lo que hay y no pienso volver a ordenarla, pero sin eso se me olvida que tengo
+R42 | compra | 51–100 :: cuando hay mucha gente, no se cuanto abrir ni cual primero
+R44 | compra | 10–20 :: No me cuesta, tengo pocas y las conozco
+R46 | compra | 10–20 :: no se, nunca lo habia pensado
+R48 | regalo | 21–50 :: Mas que elegir, no conozco las marcas. Pero tampoco me quita el sueño
+R49 | compra | 51–100 :: Mi marido saca botellas y no anota, entonces la planilla nunca calza. Eso me ha hecho comprar de mas dos veces
+R50 | compra | Más de 100 :: Ojala fuera dificil jaja, es lo que mas me gusta del tema
+
+Q11 detalle
+R01 | 21–50 | compra | Q9=No llevo r | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R03 | 51–100 | compra | Q9=Planilla o | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R11 | 21–50 | compra | Q9=No llevo r | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir; Otras personas de la casa sacaban botellas sin anotarlas
+R12 | 51–100 | compra | Q9=No llevo r | Cargar cada botella nueva tomaba mucho tiempo; Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R20 | 51–100 | compra | Q9=App de vin | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R25 | 21–50 | compra | Q9=No llevo r | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R28 | 51–100 | compra | Q9=No llevo r | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R31 | 21–50 | compra | Q9=Planilla o | Cargar cada botella nueva tomaba mucho tiempo
+R39 | 21–50 | compra | Q9=No llevo r | Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
+R47 | 21–50 | compra | Q9=Otro: Foto | No me servía para nada concreto; Otro: Empezo a ser un trabajo mas que un hobby
+R49 | 51–100 | compra | Q9=Planilla o | Otras personas de la casa sacaban botellas sin anotarlas; Me olvidaba de anotar las botellas que abría o regalaba, y el registro dejó de coincidir
