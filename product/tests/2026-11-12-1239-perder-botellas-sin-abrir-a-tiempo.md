@@ -87,8 +87,30 @@ Están en prueba A4 (`revision-de-cava`) y A2 (`recordatorio-por-lote`). La evid
 
 ## Resultados
 
-*(Lo agrega `/analyze-solution-tests`.)*
+> **Ensayo, procedencia `synthetic`.** Estos resultados vienen de la simulación de `Notas/Ensayo/t1…t3/`, generada por Claude entre el 2026-11-17 y el 2026-11-18 para practicar el análisis. Se registran aquí el 2026-12-16 a pedido del fundador. **No mueven creencias de `product/overview.md`.** Las pruebas reales siguen pendientes y cada prueba mantiene su estado `ready`.
+
+### T1. revision-de-cava (synthetic, rehearsal): failed
+
+- **Qué se observó:** 8 personas, 7 completaron la prueba (P1-08 dejó de responder). (a) Abrió al menos una botella señalada: 5/8. (b) Mandó material para la 2.ª revisión dentro de 14 días: 3/8. Cumplen (a) y (b): 3/8 (P1-01, P1-02, P1-06).
+- **Listas con 0–1 botellas:** 2/8 (P1-03 y P1-05), así que según la regla el problema no es la frecuencia.
+- **Casos que pesan:** P1-04 mandó a los 20 días (fuera de plazo) y P1-05 dijo "me interesa" sin mandar material. Ninguno de los dos cuenta como (b).
+- **Resultado:** `failed`. **Decisión según la regla:** `change`. La lista sirve, pero no hay repetición, así que hay que revisar el formato.
+
+### T2. recordatorio-por-lote (synthetic, rehearsal): passed
+
+- **Qué se observó:** 8 personas y 22 avisos. A14 quedó fuera de rango, así que entran 21. Terminan en apertura o decisión explícita dentro de 30 días: **12/21 = 57%** (umbral 50%).
+- **Lo que el número no muestra:** de esos 12, 4 avisos estaban en fechas en que la persona ya pensaba abrir la botella (A05, A06, A12 y A19), una botella se abrió antes de que sonara el aviso (A08) y una decisión fue guardarla 11 años más (A11). Si se descuentan los 5 primeros, el aviso explica a lo más 7/21 = 33%.
+- **Otras señales:** un aviso se perdió con el teléfono (A18 y A20), uno sonó en el calendario del trabajo y se cerró (A04), uno sonó en vacaciones (A13), las botellas especiales se pospusieron (A07 y A09) y una persona pidió saber si su botella estaba lista (P2-04).
+- **Resultado:** `passed`. **Decisión según la regla:** `continue`.
+
+### T3. revision-de-cava, estimar la ventana (synthetic, rehearsal): failed
+
+- **Qué se observó:** 30 botellas. Dentro de ±1 año del sommelier: 20/30 = 66,7% en total (umbral 75%) y 7/12 = 58,3% en el subconjunto chileno chico (umbral 60%). Costo promedio de USD 0,12 y 2,0 minutos por botella.
+- **Resultado:** `failed`. **Decisión según la regla:** `change`. El total queda entre 60% y 74%, así que A4 pasa a ser una revisión asistida: la fecha la valida un experto o la confirma la persona.
 
 ## Decisión
 
-*(Lo agrega `/analyze-solution-tests`.)*
+> **Ensayo, procedencia `synthetic`.** Es lo que dirían las reglas con estos datos. No reemplaza la decisión que se tome con las pruebas reales.
+
+- **A2 `recordatorio-por-lote`: continue.** T2 pasa, pero con poco margen. Además, buena parte de los aciertos no los causó el aviso: la versión siguiente tiene que medir qué cambia el aviso respecto de lo que la persona ya iba a hacer.
+- **A4 `revision-de-cava`: change.** Hay que revisar el formato de la lista (T1) y pasar a una revisión asistida (T3). Sigue pendiente decidir quién valida la fecha (un experto o la persona). Esa versión necesita su propia prueba.

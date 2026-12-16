@@ -77,3 +77,25 @@ Ordenadas por impacto × incertidumbre. La primera es la siguiente a atacar.
 14. [feature: recordatorio-por-lote] [value] En al menos la mitad de los avisos, la persona
     abre la botella o toma una decisión explícita sobre ella dentro de 30 días.
     *(Umbral provisional.)*
+15. [feature: recordatorio-por-lote] [value] Con un aviso en la fecha que eligió la persona y el
+    límite sugerido a la vista, al menos el 50% de los avisos termina en apertura o decisión
+    explícita dentro de 30 días, y al menos el 25% si se descuentan los avisos puestos en
+    fechas en que la persona ya pensaba abrir la botella.
+16. [feature: recordatorio-por-lote] [value] Al menos la mitad de los avisos de límite (30 días
+    antes del límite) termina en apertura o decisión explícita antes del límite.
+17. [feature: recordatorio-por-lote] [value] Un solo mensaje 7 días después del aviso de la
+    persona, cuando no respondió, resuelve al menos 1 de cada 3 avisos sin acción, sin que la
+    persona pida dejar de recibirlos. *(Umbral provisional; los 7 días salen de datos
+    synthetic.)*
+18. [feature: recordatorio-por-lote] [feasibility] Con el dato de guarda de la persona y la
+    revisión de un sommelier en los casos de baja confianza, al menos el 75% de los límites
+    cae a ±1 año del experto en total y al menos el 60% en vinos chilenos chicos. *(Variante
+    asistida de la creencia 11, con los mismos umbrales de T3.)*
+19. [feature: recordatorio-por-lote] [viability] La revisión del sommelier, con respuesta en
+    máximo 5 días hábiles, cuesta lo bastante poco por lote en minutos y en plata como para
+    que el aviso sea viable. *(Umbral por definir. Según T3, irían a revisión entre 1 y 2 de
+    cada 5 botellas.)*
+20. [feature: recordatorio-por-lote] [usability] Anotar un lote con su guarda y poner su fecha
+    toma menos de un minuto, y el evento queda en el calendario que la persona usa de verdad.
+21. [feature: recordatorio-por-lote] [viability] Al menos el 25% de quienes agendaron avisos con
+    el producto paga por seguir usándolo. *(Umbral provisional.)*
