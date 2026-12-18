@@ -55,3 +55,20 @@ Primera revisión de evidencia (cubre del 2026-10-13 al 2026-10-27).
   **AI proposed:** Pasa si al menos 80% de las estimaciones cae dentro de ±1 año del experto en total y al menos 70% en vinos chilenos de productores chicos.
   **Human decided:** 75% en total y 60% en el subconjunto chileno.
   **Why:** Decisión del fundador al fijar los umbrales, antes de correr la prueba.
+
+## 2026-12-18
+
+- **Artifact:** product/metrics/2026-12-18-1233-recordatorio-por-lote.md (`acquisition`)
+  **AI proposed:** Una sola señal de `acquisition`: anotar un lote y agendar su aviso, con meta del 40%.
+  **Human decided:** Separarlas: `acquisition` = anotar un lote (40%), y agendar el aviso como paso intermedio medido aparte (≥80% de quienes anotan).
+  **Why:** Así se distingue si la persona no llega a la función o si se cae en el paso de agendar (usabilidad, creencia 20), y el Nivel 1 no falla por uso sin que se note.
+
+- **Artifact:** product/metrics/2026-12-18-1233-recordatorio-por-lote.md (`satisfaction`)
+  **AI proposed:** Solo un CSAT (1–5) después de la primera respuesta a un aviso.
+  **Human decided:** CSAT más un CES de una pregunta al terminar de agendar el primer aviso, leído junto al paso de agendar.
+  **Why:** El CES separa los problemas de uso de los de valor. Se eligió después de comparar CSAT, pulgar, CES, NPS y Sean Ellis.
+
+- **Artifact:** product/metrics/2026-12-18-1233-recordatorio-por-lote.md (`retention`)
+  **AI proposed:** Curva de retención con cohortes por semana de la primera activación.
+  **Human decided:** Cohortes por mes.
+  **Why:** Con pocas personas, los grupos semanales quedarían de 1 o 2 personas; con un lote cada 1 a 3 meses, el mes no pierde precisión. (Ajuste propuesto por la IA después de una pregunta del fundador.)

@@ -128,6 +128,8 @@ Probado en: `product/tests/2026-11-12-1239-perder-botellas-sin-abrir-a-tiempo.md
 - T1 Revisión de cava: prueba A4, no esta spec.
 - No hay pruebas reales. Las creencias 11 y 14 siguen abiertas.
 
+Métricas: `product/metrics/2026-12-18-1233-recordatorio-por-lote.md`
+
 ## Supuestos
 
 - [feature: recordatorio-por-lote] [value] Creencia 14 de `product/overview.md`. **No verificada en esta versión:** T2 probó el aviso sin un límite a la vista y con el seguimiento a los 30 días.
