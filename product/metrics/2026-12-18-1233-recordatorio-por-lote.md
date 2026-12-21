@@ -51,7 +51,7 @@ Define una ventana de retención de 90 días.
   - Avisos pospuestos que después se resuelven / avisos pospuestos.
   - Alerta de "ya no está": si más de 1 de cada 5 respuestas es "ya no está", la cantidad registrada no calza con la real, y hay que mirar eso antes que el valor. Umbral provisional.
 - **Eventos necesarios:**
-  - `aviso_sonado` {persona, aviso_id, lote_id, fecha}
+  - `aviso_sonado` {persona, aviso_id, lote_id, fecha}: lo registra la app cuando llega la fecha agendada, no el calendario externo, que no avisa cuándo dispara el evento. Un aviso pospuesto vuelve a sonar en su nueva fecha. *(Decisión del PM, 2026-12-21, tras `product/insights/2026-12-21-1148-stakeholder-review-update-ingenieria.md`.)*
   - `aviso_respondido` {persona, aviso_id, opción (abrí / decidí / regalé_cociné / ya_no_está / posponer), origen (aviso / mensaje_7d), n_abiertas, estado (bien / cansada), fecha_u_ocasión_decidida, nueva_fecha, fecha}
   - `mensaje_7d_enviado` {persona, aviso_id, canal (whatsapp / correo), fecha}
   - `mensaje_7d_baja` {persona, canal, fecha}
